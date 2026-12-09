@@ -1,0 +1,84 @@
+
+# Visual Studio user-specific files
+.vs/
+
+# Compiled object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.ipa
+
+# Generated project files
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Precompiled assets
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Binary files
+Binaries/
+Plugins/**/Binaries/
+
+# Intermediate files
+Intermediate/
+Plugins/**/Intermediate/
+
+# Builds
+Build/*
+
+# Whitelist PakBlacklist files
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+
+# Don't ignore icon files
+!Build/**/*.ico
+
+# Built data for maps
+*_BuiltData.uasset
+
+# Saved editor data
+Saved/
+
+# Cache files
+DerivedDataCache/
+
+# Packaged Unreal Engine builds
+Windows/
+WindowsNoEditor/
+Linux/
+MacNoEditor/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+

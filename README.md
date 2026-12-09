@@ -1,0 +1,2 @@
+# The Original
+# The Original – Medieval Action Game  The Original is a medieval action-stealth game developed in Unreal Engine 5. Set across a medieval town and surrounding forest, players must navigate enemy patrols, use stealth takedowns, engage in combat and progress through increasingly challenging encounters.  The gameplay combines stealth mechanics, tactical combat, enemy encounters and a final boss fight. Developed independently, the project showcases my experience with Unreal Engine, gameplay mechanics, level design, enemy AI and game development.
